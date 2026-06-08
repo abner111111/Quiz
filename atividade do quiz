@@ -1,0 +1,182 @@
+programa {
+funcao inicio() {
+
+cadeia resposta
+inteiro opcaoMenu = 0, acertos = 0, erros = 0, pontuacaoFinal = 0
+
+enquanto (opcaoMenu != 3) {
+escreva("=========================================\n")
+escreva(" QUIZ DO FREE FIRE (FF) \n")
+escreva("=========================================\n")
+escreva(" 1) Iniciar Quiz\n")
+escreva(" 2) Ver Regras\n")
+escreva(" 3) Sair\n")
+escreva(" 4) Ver Criadores do Quiz \n")
+escreva("=========================================\n")
+escreva("Escolha uma opção: ")
+leia(opcaoMenu)
+limpa()
+
+escolha (opcaoMenu) {
+caso 1:
+acertos = 0
+erros = 0
+
+escreva("--- O JOGO COMEÇOU! RUMO AO BOOYAH! ---\n\n")
+
+
+escreva("Pergunta 1: Quantos jogadores caem no mapa clássico?\n")
+escreva("A) 100 jogadores\nB) 50 jogadores\nC) 20 jogadores\nD) 4 jogadores\nE) 60 jogadores\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "B" ou resposta == "b") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é B.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 2: Qual termo se usa quando você vence a partida?\n")
+escreva("A) Victory Royale\nB) Winner Winner\nC) BOOYAH!\nD) Ace\nE) Chicken Dinner\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "C" ou resposta == "c") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é C.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 3: Qual item cria uma barreira de proteção?\n")
+escreva("A) Granada de Gel\nB) Cogumelo\nC) Kit Médico\nD) Inalador\nE) Mina Terrestre\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "A" ou resposta == "a") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é A.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 4: Qual é o nome do primeiro mapa do Free Fire?\n")
+escreva("A) Purgatório\nB) Kalahari\nC) Bermuda\nD) Alpes\nE) Nova Terra\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "C" ou resposta == "c") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é C.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 5: Qual criatura voadora deixa os jogadores no mapa?\n")
+escreva("A) Dragão\nB) Avião\nC) Dirigível\nD) Drone\nE) Paraquedas\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "B" ou resposta == "b") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é B.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 6: Qual destes itens recupera sua vida em movimento?\n")
+escreva("A) Kit Médico\nB) Caixa de Reparo\nC) Fogueira\nD) Inalador\nE) Cogumelo Nível 4\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "D" ou resposta == "d") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é D.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 7: Qual é o nome do modo de jogo focado em disputas 4v4?\n")
+escreva("A) Contra Squad\nB) Gladiadores FF\nC) Hora do Rush\nD) Batata Quente\nE) Invasão Zumbi\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "A" ou resposta == "a") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é A.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 8: Que tipo de arma é a famosa 'AWM'?\n")
+escreva("A) Pistola\nB) Rifle de Assalto\nC) Rifle de Sniper\nD) Escopeta\nE) Arma Branca\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "C" ou resposta == "c") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é C.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 9: O que o 'drone' faz quando passa pelo mapa?\n")
+escreva("A) Dropa armas raras\nB) Cura os jogadores\nC) Revela a posição de inimigos próximos\nD) Lança bombas\nE) Elimina quem está fora da zona\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "C" ou resposta == "c") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é C.\n\n") erros = erros + 1 }
+
+
+escreva("Pergunta 10: Qual é o nível máximo que um Colete de proteção alcança no mapa comum?\n")
+escreva("A) Nível 1\nB) Nível 2\nC) Nível 3\nD) Nível 4\nE) Nível 5\n")
+escreva("(Ou digite G para voltar ao menu principal)\n")
+escreva("Sua resposta: ")
+leia(resposta)
+se (resposta == "G" ou resposta == "g") { limpa() pare }
+se (resposta == "D" ou resposta == "d") { escreva("Resposta Correta!\n\n") acertos = acertos + 1 }
+senao { escreva("Resposta Errada! O correto é D.\n\n") erros = erros + 1 }
+
+
+pontuacaoFinal = acertos * 10
+
+para (inteiro i = 1; i <= 30; i++) {
+escreva("=")
+}
+escreva("\n")
+escreva("======= FIM DO QUIZ =======\n")
+escreva("Acertos : ", acertos, " / 10\n")
+escreva("Erros : ", erros, " / 10\n")
+escreva("Pontos : ", pontuacaoFinal, " pontos\n")
+para (inteiro i = 1; i <= 30; i++) {
+escreva("=")
+}
+escreva("\n")
+
+escreva("Digite qualquer letra ou aperte Enter para voltar...")
+leia(resposta)
+limpa()
+pare
+
+caso 2:
+escreva("=================== REGRAS ===================\n")
+escreva("1. O jogo possui 10 perguntas sobre Free Fire.\n")
+escreva("2. Use apenas as letras A, B, C, D ou E para responder.\n")
+escreva("3. Cada acerto vale 10 pontos (Máximo: 100 pontos).\n")
+escreva("4. A cada erro você não pontua. \n")
+escreva("5. Digite G em qualquer pergunta para voltar ao menu.\n")
+escreva("==============================================\n")
+escreva("Digite qualquer letra ou aperte Enter para voltar...")
+leia(resposta)
+limpa()
+pare
+
+caso 3:
+escreva("Saindo do jogo...\n")
+pare
+
+caso 4:
+escreva("=================== CRIADORES DO QUIZ ===================\n")
+escreva("1. LUIS GUILHERME.\n2. ARTHUR ABNER.\n3. VITOR HUGO.\n")
+escreva("Digite qualquer letra ou aperte Enter para voltar...")
+leia(resposta)
+limpa()
+pare
+
+caso contrario:
+escreva("Opção inválida!\n")
+escreva("Digite qualquer letra ou aperte Enter para voltar...")
+leia(resposta)
+limpa()
+pare
+}
+}
+}
+}
